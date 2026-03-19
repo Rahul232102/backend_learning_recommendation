@@ -1,0 +1,6 @@
+course_id,title,subject,level,difficulty,description
+101,Algebra Basic,Math,school,beginner,Basic algebra concepts
+102,Physics Fundamentals,Science,school,beginner,Intro to physics
+103,Python Programming,Programming,college,beginner,Python coding basics
+104,Data Science Intro,Programming,college,intermediate,Intro to ML and data
+105,Engineering Mechanics,Engineering,college,intermediate,Mechanical principles

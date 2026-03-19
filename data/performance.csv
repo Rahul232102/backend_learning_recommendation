@@ -1,0 +1,6 @@
+student_id,course_id,score,time_spent,completion
+1,101,85,5,100
+2,102,75,4,80
+3,103,90,8,100
+4,101,65,3,70
+5,105,88,7,95
